@@ -1,0 +1,11 @@
+.DS_Store
+*.o
+*.a
+Image
+System.map
+tmp_make
+core
+boot/bootsect
+boot/setup
+tools/system
+tools/build
